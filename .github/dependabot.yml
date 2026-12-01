@@ -32,9 +32,6 @@ updates:
         patterns: ["*"]
         update-types:
           - "major"
-      security:
-        applies-to: "security-updates"
-        patterns: ["*"]
     cooldown:
       default-days: 3
       semver-major-days: 7
@@ -55,9 +52,6 @@ updates:
         patterns: ["*"]
         update-types:
           - "major"
-      security:
-        applies-to: "security-updates"
-        patterns: ["*"]
     cooldown:
       default-days: 3
     open-pull-requests-limit: 5
